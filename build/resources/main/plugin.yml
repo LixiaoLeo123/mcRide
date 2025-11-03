@@ -1,0 +1,23 @@
+name: mcRide
+version: 1.0.0
+main: org.drantiss.Main
+description: let a player to ride another player
+author: Drantiss
+api-version: '1.21.8'
+commands:
+  ride:
+    description: Ride the player you are looking at.
+    usage: /ride
+    permission: mcride.ride
+  shakeitoff:
+    description: Shake off the player riding on you.
+    usage: /shakeitoff
+    permission: mcride.shakeitoff
+
+permissions:
+  mcride.ride:
+    description: Allows the player to use the /ride command.
+    default: true
+  mcride.shakeitoff:
+    description: Allows the player to use the /shakeitoff command.
+    default: true
